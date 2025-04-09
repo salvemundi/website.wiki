@@ -35,7 +35,7 @@ Before setting up the project, make sure the following tools are installed:
 
 ```
    git clone https://github.com/salvemundi/website.git
-   cd samuwebsitev6
+   cd /website/samuwebsitev6
 ```
 
 ## 3. 🚀 Running the Application  
