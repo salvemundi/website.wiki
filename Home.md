@@ -1,5 +1,8 @@
 # Welcome to the samuwebsitev6 wiki!
 
+1. [about the samu webiste](https://github.com/salvemundi/website/wiki)
+2. [Setup instructions](https://github.com/salvemundi/website/wiki/setup-instructions)
+
 ### Basic setup of the project:
 
 Properties of the project setup
