@@ -1,3 +1,6 @@
+1. [about the samu webiste](https://github.com/salvemundi/website/wiki)
+2. [Setup instructions](https://github.com/salvemundi/website/wiki/setup-instructions)
+
 requirements:
 
 **step 1: install nodejs**
