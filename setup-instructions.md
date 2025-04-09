@@ -18,6 +18,7 @@ in the terminal in the folder type
 `npm run dev`
 
 **step 4**
+
 the app should now be running and openable in the web browser trough 
 
 http://localhost:3000/
