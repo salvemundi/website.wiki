@@ -58,7 +58,7 @@ hotfix/fix-prod-crash
 
 every commit has to be made in the following format:
 
-`<issue-id>-<short-description>`
+`(<issue-id>)<short-description>`
 
 **issue-id**
 
@@ -74,4 +74,4 @@ a description isn't required but would be best
 
 **example**
 
-`# 7 fixed unknow user error in login page`
+`(#7)fixed unknow user error in login page`
