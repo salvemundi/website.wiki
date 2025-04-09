@@ -10,17 +10,18 @@ node js is required for running the project, minimally version 18 and higher.
 * _MacOs:_ use homebrew
 * _ubuntu:_ sudo apt install nodejs
 
-**step2: **
+
+**step2: directory**
 
 when node js is installed, open the repository in the folder _samuwebsitev6_
 
-**step 3**
+**step 3: running**
 
 in the terminal in the folder type
 
 `npm run dev`
 
-**step 4**
+**step 4: opening**
 
 the app should now be running and openable in the web browser trough 
 
