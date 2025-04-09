@@ -1,18 +1,30 @@
-# Welcome to the samuwebsitev6 wiki!
+# 🧭 Welcome to the SamuWebsiteV6 Wiki
 
-1. [about the samu webiste](https://github.com/salvemundi/website/wiki)
-2. [Setup instructions](https://github.com/salvemundi/website/wiki/setup-instructions)
+This wiki contains documentation and guidelines for working on the `samuwebsitev6` project. Use the index below to navigate between setup instructions and our team's way of working.
 
-### Basic setup of the project:
+---
 
-Properties of the project setup
+## 📚 Index
 
-* TypeScript √
-* ESLint √
-* Tailwind CSS √
-* App Router √
-* use Turbopack for `next dev` √
+1. [⚙️ Setup Instructions](https://github.com/salvemundi/website/wiki/setup-instructions)  
+   How to get the project up and running on your local machine.
 
-no customize import alias (`@/*` by default)
+2. [🛠️ Way of Working](https://github.com/salvemundi/website/wiki/Way-of-working)  
+   Our Git workflow, task/issue rules, branching strategies, and commit formats.
 
+---
 
+## 🚀 Project Setup Summary
+
+This project is built with modern web development tools and best practices. Here's a quick overview of the tech stack and configuration:
+
+| Feature             | Status |
+|---------------------|--------|
+| TypeScript          | ✅     |
+| ESLint              | ✅     |
+| Tailwind CSS        | ✅     |
+| Next.js App Router  | ✅     |
+| Turbopack (for `next dev`) | ✅ |
+| Import Alias (`@/*`) | ❌ Not Customized |
+
+---

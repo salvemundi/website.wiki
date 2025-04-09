@@ -1,28 +1,56 @@
-1. [about the samu webiste](https://github.com/salvemundi/website/wiki)
-2. [Setup instructions](https://github.com/salvemundi/website/wiki/setup-instructions)
+# ⚙️ Setup Instructions
 
-requirements:
+This page explains how to set up and run the `samuwebsitev6` project on your local machine.
 
-**step 1: install nodejs**
+---
 
-node js is required for running the project, minimally version 18 and higher.
-* _windows install:_ [download exe](https://nodejs.org/dist/v22.14.0/node-v22.14.0-x64.msi)
-* _MacOs:_ use homebrew
-* _ubuntu:_ sudo apt install nodejs
+## 📚 Table of Contents
+
+- [⚙️ Setup Instructions](#️-setup-instructions)
+  - [📚 Table of Contents](#-table-of-contents)
+  - [1. 🔧 Requirements](#1--requirements)
+  - [2. 📦 Installation Steps](#2--installation-steps)
+  - [3. 🚀 Running the Application](#3--running-the-application)
+  - [4. 🌐 Opening the App](#4--opening-the-app)
 
 
-**step2: directory**
+---
 
-when node js is installed, open the repository in the folder _samuwebsitev6_
+## 1. 🔧 Requirements
 
-**step 3: running**
+Before setting up the project, make sure the following tools are installed:
 
-in the terminal in the folder type
+- **Node.js** — version 18 or higher  
+  - _Windows:_ [Download EXE](https://nodejs.org/dist/v22.14.0/node-v22.14.0-x64.msi)  
+  - _macOS:_ `brew install node`  
+  - _Ubuntu:_ `sudo apt install nodejs`
+
+- **npm** — comes with Node.js (confirm with `npm -v`)
+
+---
+
+## 2. 📦 Installation Steps
+
+1. **Clone the Repository**
+
+```
+   git clone https://github.com/salvemundi/website.git
+   cd samuwebsitev6
+```
+
+## 3. 🚀 Running the Application  
+
+inside the samuwebsitev6, run the following command to start the development server:
 
 `npm run dev`
 
-**step 4: opening**
+This will compile the project using Turbopack and start a hot-reloading development server.
 
-the app should now be running and openable in the web browser trough 
+## 4. 🌐 Opening the App  
 
-http://localhost:3000/
+Once the server is running, open your browser and go to:
+
+[http://localhost:3000/](http://localhost:3000/)
+
+You should see the landing page of the SamuWebsiteV6 project.
+
