@@ -22,9 +22,6 @@ This page defines the rules and conventions for working with Git in this project
 
 ## 1. ✅ Creating Issues
 
-- **Use Templates**  
-  Always use the provided issue templates (e.g., Bug, Feature, Refactor) to ensure consistency.
-
 - **One Topic per Issue**  
   Don’t mix unrelated concerns in one issue. Keep things atomic.
 
