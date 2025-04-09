@@ -1,77 +1,156 @@
-1. [about the Samu website](https://github.com/salvemundi/website/wiki)
-2. [Setup instructions](https://github.com/salvemundi/website/wiki/setup-instructions)
+# 🧭 Way of Working — Git Workflow Guidelines
 
-## code format rules
+This page defines the rules and conventions for working with Git in this project. It includes everything from task management to branching and commit formats. Follow these rules to keep our work consistent and efficient.
 
-1. write code and comments in English
-2. use PasCal case for naming convention
-   1. examples: "MyFeature" "UserLogin"
+---
 
-## Branching
+## 📚 Table of Contents
 
-The branch name's will be formatted as following:
+- [🧭 Way of Working — Git Workflow Guidelines](#-way-of-working--git-workflow-guidelines)
+  - [📚 Table of Contents](#-table-of-contents)
+  - [1. ✅ Creating Issues](#1--creating-issues)
+  - [2. 🗂️ Assigning and Ownership](#2-️-assigning-and-ownership)
+  - [3. 🔄 Workflow \& States](#3--workflow--states)
+  - [4. 🔗 Referencing in Commits \& PRs](#4--referencing-in-commits--prs)
+  - [5. 💬 Communication \& Comments](#5--communication--comments)
+  - [6. 📦 **Branching Strategy**](#6--branching-strategy)
+  - [7. 📋 **Workflow Rules**](#7--workflow-rules)
+  - [8. 💾 **Commit Format**](#8--commit-format)
+  - [9. 🌍 **Code Format Rules**](#9--code-format-rules)
 
-`<prefix>/<issue-id>-<short-description>`
+---
 
-**prefix**
-Every branch name starts with a prefix that clearly defines the purpose of the branch:
+## 1. ✅ Creating Issues
 
-* `feature/` – For new features
-* `fix/` – For bug fixes
-* `refactor/` – For restructuring code without changing functionality
-* `chore/` – For maintenance, config updates, deps, etc.
-* `hotfix/` – For urgent fixes to production
-* `test/` – For testing experiments
+- **Use Templates**  
+  Always use the provided issue templates (e.g., Bug, Feature, Refactor) to ensure consistency.
 
-**issue-id**
+- **One Topic per Issue**  
+  Don’t mix unrelated concerns in one issue. Keep things atomic.
 
-the issue id points to the the issue that corresponds to the changes made in the branch.
+- **Use Clear, Actionable Titles**  
+  Example: `Fix crash on login when password is empty` instead of `Login issue`.
 
-**short description**
-this descripes the branch in 2 or 3 words. It should be clear what the branch is for reading this description
+- **Write a Descriptive Body**  
+  - Explain **what** the problem/request is.
+  - Include **reproduction steps**, if it’s a bug.
+  - Add **acceptance criteria**, if it's a feature/task.
 
-_**examples:**_
+- **Label Appropriately**  
+  Use labels like `bug`, `enhancement`, `urgent`, or `needs discussion`.
 
-```
-feature/123-login-page
-fix/345-fix-navbar-bug
-refactor/401-cleanup-auth-handler
-chore/update-eslint-config
-hotfix/fix-prod-crash
+- **Assign a Priority** *(to be discussed)*  
+  Use labels or tags to mark priority (`low`, `medium`, `high`, `critical`).
 
-```
+---
 
-**rules**
+## 2. 🗂️ Assigning and Ownership
 
-* use kebab case for naming(no capital letters)
-* avoid long names
-  
+- **Assign Yourself When You Start**  
+  This signals ownership and prevents duplicated work.
 
-## tasks/issues
+- **Unassign When You Stop**  
+  If you stop working on an issue, unassign yourself and leave a comment on status. If you plan to come back to it soon, keep it `in progress`.
 
-1. make sure u use of the issues and todo table's
-2. when working on a task put it in _inProgress_ so no one else will start working on it
-3. when done with a task put it in needs documentation, so everyone knows you only need to create the documentation for the feature
-4. Only when the documentation is done you can put the task in _needsReview_
+- **One Assignee Per Issue**  
+  If multiple people work on it, split into subtasks or clearly define roles in comments.
 
-## commit format
+---
 
-every commit has to be made in the following format:
+## 3. 🔄 Workflow & States
 
-`(<issue-id>)<short-description>`
+Use and respect issue states:
 
-**issue-id**
+- `Open`: New or unclaimed
+- `in progress`: Actively being worked on
+- `needs documentation`: Feature is done, only documentation left
+- `In Review`: Undergoing code review
+- `Blocked`: Waiting on something else
+- `Closed`: Completed and merged
 
-the issue id points to the the issue that corresponds to the changes made in the branch.
+Update the status as you work through a task.
 
-do this by adding the issue id with a # before it(_#id_)
+---
 
-**title**
+## 4. 🔗 Referencing in Commits & PRs
 
-a title which makes clear what the commit does by just reading this
+- **Reference Issues in Branches and Commits**  
+  Always include the issue number in commit messages:  
+  `(#7)Fix: unknown user error on login page`
 
-a description isn't required but would be best
+- **Close Automatically with PRs**  
+  Use GitHub keywords to auto-close issues:  
+  `Fixes #7`, `Closes #42`, etc.
 
-**example**
+---
 
-`(#7)fixed unknow user error in login page`
+## 5. 💬 Communication & Comments
+
+- **Leave Contextual Comments**  
+  Describe changes or raise concerns in the issue itself.
+
+- **Use Checklists for Larger Tasks**  
+  Track subtasks and their progress:
+
+  ```markdown
+  - [x] Design database schema
+  - [ ] Implement API
+  - [ ] Add tests
+
+## 6. 📦 **Branching Strategy**
+
+Branches should follow the format:
+
+    <prefix>/<issue-id>-<short-description>
+
+**🔹 Prefix Options:**
+- `feature/` – New features
+- `fix/` – Bug fixes
+- `refactor/` – Internal code improvements
+- `chore/` – Maintenance or setup (e.g., config updates, deps)
+- `hotfix/` – Urgent fixes to production
+- `test/` – Experimental/testing code
+
+**🔹 Issue ID:**
+This links the branch to the related issue (e.g., 123).
+
+**🔹 Short Description:**
+Keep it short (2–3 words) and descriptive. Use kebab-case (lowercase with hyphens), no capital letters.
+
+**🧪 Examples:**
+- `feature/123-login-page`
+- `fix/345-navbar-crash`
+- `refactor/401-auth-handler-cleanup`
+- `chore/110-update-eslint-config`
+- `hotfix/999-prod-crash`
+
+## 7. 📋 **Workflow Rules**
+
+- Always use the issue tracker and to-do tables to organize your work.
+- When starting a task, move it to **in progress** to claim it.
+- When finished with the functionality, move it to **needs documentation**.
+- Only after documentation is done, move the task to **needs review**.
+
+## 8. 💾 **Commit Format**
+
+All commits should follow this format:
+
+    (#<issue-id>)<short-description>
+
+**🔹 Issue ID:**
+Prefix the related issue number with `#` (e.g., `#42`).
+
+**🔹 Short Description:**
+Clearly explain what the commit does. A longer description (body) is optional but recommended for context.
+
+**✅ Example:**
+    
+    (#7)fixed unknown user error in login page
+
+## 9. 🌍 **Code Format Rules**
+
+- Use English for all code and comments.
+- Use PascalCase for naming things like classes and components.
+  - Examples: `MyFeature`, `UserLogin`, `MainHeader`
+
+Stick to these rules and we all move faster. If something needs tweaking, propose the change — nothing here is set in stone.
