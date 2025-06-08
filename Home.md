@@ -29,7 +29,8 @@ This project is built with modern web development tools and best practices. Here
 
 ---
 
-##framework
+## framework
+
 For this project we will be using
 nest js as backend
 html/css as frontend
