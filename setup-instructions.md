@@ -28,7 +28,9 @@ Before setting up the project, make sure the following tools are installed:
 - **npm** — comes with Node.js (confirm with `npm -v`)
 after downloading npm, run in the terminal:
 
-`npm install`
+```
+npm install
+```
 
 ---
 
