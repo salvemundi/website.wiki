@@ -28,9 +28,7 @@ Before setting up the project, make sure the following tools are installed:
 - **npm** — comes with Node.js (confirm with `npm -v`)
 after downloading npm, run in the terminal:
 
-```
-npm install
-```
+
 
 ---
 
@@ -41,6 +39,10 @@ npm install
 ```
    git clone https://github.com/salvemundi/website.git
    cd /website/samuwebsitev6
+```
+
+```
+npm install
 ```
 
 ## 3. 🚀 Running the Application  
