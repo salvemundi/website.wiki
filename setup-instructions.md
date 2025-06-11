@@ -26,7 +26,6 @@ Before setting up the project, make sure the following tools are installed:
   - _Ubuntu:_ `sudo apt install nodejs`
 
 - **npm** — comes with Node.js (confirm with `npm -v`)
-after downloading npm, run in the terminal:
 
 
 
@@ -41,6 +40,7 @@ after downloading npm, run in the terminal:
    cd /website/samuwebsitev6
 ```
 
+after cloning and going into the right directory run:
 ```
 npm install
 ```
