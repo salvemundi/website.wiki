@@ -96,30 +96,12 @@ Update the status as you work through a task.
 
 ## 6. 📦 **Branching Strategy**
 
-Branches should follow the format:
+We will be using the following strategy:
+- main branch: this branch will be the actual production website
+- pipeline branch: in this branch we will be testing if the latest deveopment branch will work in production
+- development: in this branch we will be running de development server
 
-    <prefix>/<issue-id>-<short-description>
-
-**🔹 Prefix Options:**
-- `feature/` – New features
-- `fix/` – Bug fixes
-- `refactor/` – Internal code improvements
-- `chore/` – Maintenance or setup (e.g., config updates, deps)
-- `hotfix/` – Urgent fixes to production
-- `test/` – Experimental/testing code
-
-**🔹 Issue ID:**
-This links the branch to the related issue (e.g., 123).
-
-**🔹 Short Description:**
-Keep it short (2–3 words) and descriptive. Use kebab-case (lowercase with hyphens), no capital letters.
-
-**🧪 Examples:**
-- `feature/123-login-page`
-- `fix/345-navbar-crash`
-- `refactor/401-auth-handler-cleanup`
-- `chore/110-update-eslint-config`
-- `hotfix/999-prod-crash`
+when someone is working on a new feature of bug, they will create their own branch with a sufficient name. When the bug/feature is fixed, they will merge with the main branch. Example name devleopment branch: fixing issue #3, DevelopmentHomePage
 
 ## 7. 📋 **Workflow Rules**
 
