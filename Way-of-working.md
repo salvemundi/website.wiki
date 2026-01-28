@@ -34,10 +34,8 @@ This page defines the rules and conventions for working with Git in this project
   - Add **acceptance criteria**, if it's a feature/task.
 
 - **Label Appropriately**  
-  Use labels like `bug`, `enhancement`, `urgent`, or `needs discussion`.
+  Use labels like `bug`, `enhancement`,  or `needs discussion`.
 
-- **Assign a Priority** *(to be discussed)*  
-  Use labels or tags to mark priority (`low`, `medium`, `high`, `critical`).
 
 ---
 
